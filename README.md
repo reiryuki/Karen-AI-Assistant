@@ -28,7 +28,8 @@
 - Real time weather
 - Create Image
   - Can create image without toggling to Create Image feature
-- Add Text to Image
+- Edit Image
+  - Edit image via Java Code 
 - Modify AI Agents data
 - User Personalization
 - Multi languages
@@ -73,6 +74,10 @@ Or via ADB Shell:
 - System Speech. If your ROM doesn't have any system Speech then try to install this: https://github.com/reiryuki/Google-Text-to-Speech-Magisk-Module or https://play.google.com/store/apps/details?id=com.google.android.tts
 
 ## Download Links and Changelog
+
+v7.6 https://move2link.co/9d1da12
+- Change "Add Text to Image" to "Edit Image"
+- Fix bugs and system improvements
 
 v7.5 https://move2link.co/0c6f635
 - Remove buggy recycle bin deletion schedule
@@ -123,11 +128,6 @@ v6.7 https://move2link.co/fb53079
 - Tells the AI about the actual device battery temperature, CPU frequency, and free RAM.
 - System improvements
 
-v6.6 https://move2link.co/6d8d111
-- Reupload files if they have reached the age of 47 hours because the uploaded files are limited to 48 hours in Gemini AI Files API
-- Fix bugs
-- System improvements
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -135,7 +135,7 @@ https://t.me/ryukinotes/97
 - In Android 13 and above, enable notification permission manually to get features from notification.
 - Long press functions:
   - Files > Add/remove files
-  - Add Text to Image > Add image
+  - Edit Image > Add image
   - Screenshot > Latest/Auto
   - Camera > Rear/Front/Latest
   - Keep Speech > System speech settings
