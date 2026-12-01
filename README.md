@@ -7,10 +7,16 @@
 ## Features
 - Default Assistant Integration
 - Dual AI Agents
+  - Auto mode: AI chooses who will respond between Karen and Kalita, depending on the context of the conversation
+  - Karen mode
+  - Kalita mode
+  - Alternate mode: The responses alternated between Karen and Kalita in a balanced manner, regardless of context
+  - Random mode: The system responds randomly between Karen and Kalita, regardless of context
 - Voice & Text Chat
 - Continue with or without You
   - Generate text with history without additional prompt
 - Screen Info
+  - Reads any texts on your screen
   - Requires this app to be set as default assistant app
 - Latest/Auto Screenshot
 - Front/Rear/Latest Camera
@@ -25,24 +31,24 @@
 - Reads any URL content
 - Web Search
 - Add/update/delete calendar events
-- Real time weather
+- Real time weather info
 - Create Image
   - Can create image without toggling to Create Image feature
 - Edit Image
   - Edit image via Java Code 
-- Modify AI Agents data
-- User Personalization
+- Modify AI Agent names and personalizations
+- User personalization
 - Multi languages
 - System Speech and ElevenLabs Speech
 - Workspace
-  - Files in the workspace folder will be uploaded immediately
+  - Files in the workspace folder will be uploaded immediately if Workspace feature is on
 - Java Code
   - Prompt to control device via Java Code BeanShell automatically
   - Does not use Root nor ADB Shell nor Shizuku nor Accessibility Service permission
   - Can run Java Code without toggling to Java Code feature
 - Shell
   - Prompt to run Shell commands
-  - Can run Shell without toggling to Shell feature but Workspace toggle must be turned on
+  - Can run Shell without toggling to Shell feature
 - Accuracy of any mathematical calculations using Java Code (without toggling to Java Code feature)
 - Information about the actual device free storage, free RAM, battery temperature, & CPU frequency
 - Recycle bin
@@ -74,6 +80,16 @@ Or via ADB Shell:
 - System Speech. If your ROM doesn't have any system Speech then try to install this: https://github.com/reiryuki/Google-Text-to-Speech-Magisk-Module or https://play.google.com/store/apps/details?id=com.google.android.tts
 
 ## Download Links and Changelog
+
+v7.7 https://move2link.co/259dfc0
+- If link match \*music.youtube.com\*, then it launches YouTube Music app if available with the link
+- Add features to change the name of each agent, outside of their personalizations
+- Auto mode: AI chooses who will respond between Karen and Kalita, depending on the context of the conversation
+- Alternate mode: The responses alternated between Karen and Kalita in a balanced manner, regardless of context
+- Tells AI about external storage info
+- AI may run Shell even Workspace feature is off
+- Rename toggle "Nothing" to "Chat" 
+- Fix bugs and system improvements
 
 v7.6 https://move2link.co/9d1da12
 - Change "Add Text to Image" to "Edit Image"
@@ -122,10 +138,6 @@ v6.8 https://move2link.co/163f60d
 - Limit the maximum number of file contents of a compressed file to be uploaded to 50 files, AI chooses.
 - Fix unsupported resolution while taking photo
 - Bring back event id output after adding a calendar event
-- System improvements
-
-v6.7 https://move2link.co/fb53079
-- Tells the AI about the actual device battery temperature, CPU frequency, and free RAM.
 - System improvements
 
 ## Download Tutorial
