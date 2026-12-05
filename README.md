@@ -81,6 +81,12 @@ Or via ADB Shell:
 
 ## Download Links and Changelog
 
+v7.9 https://move2link.co/0e7ef3a
+- Auto retry in Create Image if needed
+- Latest Camera: Support external storage
+- Long press Java Code > Shell
+- Fix bugs and system improvements
+
 v7.8 https://move2link.co/d093dac
 - Fix bugs and system improvements
 
@@ -130,12 +136,6 @@ v7.0 https://move2link.co/5b6faf9
 - Fix bugs
 - System improvements
 
-v6.9 https://move2link.co/8718d38
-- Countdown toast when uploading files
-- Revert generate timeout to 60 seconds instead of 120 seconds with uploaded files
-- Tidy up workspace toast view
-- System improvements
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -153,6 +153,7 @@ https://t.me/ryukinotes/97
   - Stop Speech > Manual force stop system Speech
   - Stop Process > Shows running tasks
   - Workspace > View files in the workspace directory
+  - Java Code > Shell
 
 ## Troubleshootings
 If you can't allow Notification Listener Service or Accessibility Service, try to uninstall the app and reinstall again.
