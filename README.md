@@ -5,7 +5,7 @@
 - Karen AI Assistant is a powerful Android AI Assistant which not only chats but also web search live information, automate tasks, productivity, and intelligent device interaction.
 
 ## Features
-- Default Assistant Integration
+- Default assistant app integration
 - Dual AI Agents
   - Auto mode: AI chooses who will respond between Karen and Kalita, depending on the context of the conversation
   - Karen mode
@@ -50,6 +50,13 @@
   - Prompt to run Shell commands
   - Can run Shell without toggling to Shell feature
 - Accuracy of any mathematical calculations using Java Code (without toggling to Java Code feature)
+- MCP Workspace
+  - Modern MCP version 2026-07-28
+  - Documentation: modelcontextprotocol.io
+  - For example, you can use MCP Service in MT Manager app so that AI has the ability to modify APKs
+- Dual API mode
+  - https://generativelanguage.googleapis.com/v1beta/interactions
+  - https://generativelanguage.googleapis.com/v1beta/models/<model_name>:generateContent
 - Information about the actual device free storage, free RAM, battery temperature, & CPU frequency
 - Recycle bin
   - Files and folders will not be removed permanently by Java Code and Shell functions but will be moved to recycle_bin folder instead
@@ -72,7 +79,7 @@ Or via ADB Shell:
 `adb shell pm grant android.permission.WRITE_SECURE_SETTINGS reiryuki.karenaiassistant`
 
 ## Screenshots
-- https://t.me/ryukimodsscreenshots/147
+https://t.me/ryukimodsscreenshots/173
 
 ## Requirements
 - Android 8.1 (SDK 27) and up
@@ -80,6 +87,16 @@ Or via ADB Shell:
 - System Speech. If your ROM doesn't have any system Speech then try to install this: https://github.com/reiryuki/Google-Text-to-Speech-Magisk-Module or https://play.google.com/store/apps/details?id=com.google.android.tts
 
 ## Download Links and Changelog
+
+v8.0 https://move2link.co/2fdb467
+- Support modern MCP version 2026-07-28
+- Add a new model gemini-robotics-er-2-preview
+- Add a toggle to use new API https://generativelanguage.googleapis.com/v1beta/interactions
+- Model input can be set by number
+- Name changes applied to history
+- Long press Text Chat to write everything you do but you don't say (it will not be generated)
+- Fix bugs
+- System and UI improvements
 
 v7.9 https://move2link.co/0e7ef3a
 - Auto retry in Create Image if needed
@@ -131,29 +148,24 @@ v7.1 https://move2link.co/03bd8bc
 - Shell can access read-only outside the Workspace directory
 - System improvements
 
-v7.0 https://move2link.co/5b6faf9
-- Add a new model gemini-4-hydrogen
-- Fix bugs
-- System improvements
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
 ## Instructions
 - In Android 13 and above, enable notification permission manually to get features from notification.
 - Long press functions:
+  - Text Chat > Everything you do but you don't say
   - Files > Add/remove files
   - Edit Image > Add image
   - Screenshot > Latest/Auto
   - Camera > Rear/Front/Latest
-  - Keep Speech > System speech settings
+  - Speech > System speech settings
   - Search Song > Lyrics/Chords
   - Continue > with You/without You
-  - Edit History > Focus ON/OFF
   - Stop Speech > Manual force stop system Speech
-  - Stop Process > Shows running tasks
   - Workspace > View files in the workspace directory
   - Java Code > Shell
+  - MCP Directories > View files in the MCP directories
 
 ## Troubleshootings
 If you can't allow Notification Listener Service or Accessibility Service, try to uninstall the app and reinstall again.
@@ -172,7 +184,7 @@ Or run via ADB Shell:
 ## Known Issues
 - You need to re-set default assistant app (if you are using it) in every device boot. You can grant WRITE_SECURE_SETTINGS permission to fix that.
 - If the text output contains 3500 characters or more, Google Speech is not stopping even you have clicked the Stop Speech button. To fix that, you can long press the Stop Speech button to force stop Google Speech manually. If you are Rooted, just grant Root if it's asked, so you don't need to force stop manually.
-- If error "javax.net.ssl.SSLPeerUnverifiedException: Hostname lite.duckduckgo.com not verified" occurs, that means it's blocked by your provider and you need to use DNS or VPN.
+- If error "javax.net.ssl.SSLPeerUnverifiedException: Hostname lite.duckduckgo.com not verified" occurs, that means it's blocked by your internet provider and you need to use DNS or VPN.
 - If error "Queue full for IP:" in Create Image, it's likely the server temporary issue and not the application code error.
 
 ## Support and Bug Report
