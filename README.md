@@ -52,7 +52,7 @@
 - Accuracy of any mathematical calculations using Java Code (without toggling to Java Code feature)
 - MCP Workspace
   - Modern MCP version 2026-07-28
-  - Documentation: modelcontextprotocol.io
+  - Documentation: https://modelcontextprotocol.io/docs/2026-07-28
   - For example, you can use MCP Service in MT Manager app so that AI has the ability to modify APKs
 - Dual API mode
   - https://generativelanguage.googleapis.com/v1beta/interactions
