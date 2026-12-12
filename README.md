@@ -36,7 +36,7 @@
   - Can create image without toggling to Create Image feature
 - Edit Image
   - Edit image via Java Code 
-- Modify AI Agent names and personalizations
+- Modify AI Agents name and personalization
 - User personalization
 - Multi languages
 - System Speech and ElevenLabs Speech
@@ -49,13 +49,15 @@
 - Shell
   - Prompt to run Shell commands
   - Can run Shell without toggling to Shell feature
-- Accuracy of any mathematical calculations using Java Code (without toggling to Java Code feature)
+- Accuracy of any mathematical calculations using Shell and Java Code (without toggling to Shell nor Java Code feature)
 - MCP Workspace
   - Modern MCP version 2026-07-28
   - Documentation: https://modelcontextprotocol.io/docs/2026-07-28
   - For example, you can use MCP Service in MT Manager app so that AI has the ability to modify APKs
 - Dual API mode
   - https://generativelanguage.googleapis.com/v1beta/interactions
+    - Support url_context tools so the AI can read URL content directly even the Web Search feature is turned off
+    - Support code_execution tools if user does not upload any file, for example the AI can do mathematical calculations precisely even without Shell nor Java Code
   - https://generativelanguage.googleapis.com/v1beta/models/<model_name>:generateContent
 - Information about the actual device free storage, free RAM, battery temperature, & CPU frequency
 - Recycle bin
@@ -88,7 +90,12 @@ https://t.me/ryukimodsscreenshots/173
 
 ## Download Links and Changelog
 
+v8.1 https://move2link.co/50bb7b2
+- Perform mathematical calculations via Shell and Java
+- Fix bugs and system improvements
+
 v8.0 https://move2link.co/2fdb467
+- Target SDK 36
 - Support modern MCP version 2026-07-28
 - Add a new model gemini-robotics-er-2-preview
 - Add a toggle to use new API https://generativelanguage.googleapis.com/v1beta/interactions
@@ -140,13 +147,6 @@ v7.3 https://move2link.co/fb32a7f
 
 v7.2 https://move2link.co/31baccf
 - Fix bugs and system improvements
-
-v7.1 https://move2link.co/03bd8bc
-- Can run Java Code at initialization and after response without toggling to Java Code feature
-- Add Shell toggle feature
-- Can run Shell at initialization and after response without toggling to Shell feature but Workspace toggle must be turned on
-- Shell can access read-only outside the Workspace directory
-- System improvements
 
 ## Download Tutorial
 https://t.me/ryukinotes/97
