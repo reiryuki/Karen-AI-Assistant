@@ -20,7 +20,8 @@
   - Requires this app to be set as default assistant app
 - Latest/Auto Screenshot
 - Front/Rear/Latest Camera
-- Supports any Files
+- Files
+  - Support all mime types
 - Apps
   - Launch any apps (offline if app name (ignore case) or package name match)
   - Show all installed apps with "list" (ignore case)
@@ -90,6 +91,10 @@ https://t.me/ryukimodsscreenshots/173
 
 ## Download Links and Changelog
 
+v8.2 https://move2link.co/c24b6e4
+- Fix bugs while using more than one MCP directory
+- Fix filtering bugs
+
 v8.1 https://move2link.co/50bb7b2
 - Perform mathematical calculations via Shell and Java
 - Fix bugs and system improvements
@@ -144,9 +149,6 @@ v7.3 https://move2link.co/fb32a7f
 - Fix bugs and system improvements
 - Update Java Code prompt
 - Target SDK 36
-
-v7.2 https://move2link.co/31baccf
-- Fix bugs and system improvements
 
 ## Download Tutorial
 https://t.me/ryukinotes/97
