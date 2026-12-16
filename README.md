@@ -12,7 +12,7 @@
   - Kalita mode
   - Alternate mode: The responses alternated between Karen and Kalita in a balanced manner, regardless of context
   - Random mode: The system responds randomly between Karen and Kalita, regardless of context
-- Voice & Text Chat
+- Voice Chat & Text Chat
 - Continue with or without You
   - Generate text with history without additional prompt
 - Screen Info
@@ -45,7 +45,7 @@
   - Files in the workspace folder will be uploaded immediately if Workspace feature is on
 - Java Code
   - Prompt to control device via Java Code BeanShell automatically
-  - Does not use Root nor ADB Shell nor Shizuku nor Accessibility Service permission
+  - Does not allow Root nor ADB Shell nor Shizuku
   - Can run Java Code without toggling to Java Code feature
 - Shell
   - Prompt to run Shell commands
@@ -63,6 +63,7 @@
 - Information about the actual device free storage, free RAM, battery temperature, & CPU frequency
 - Recycle bin
   - Files and folders will not be removed permanently by Java Code and Shell functions but will be moved to recycle_bin folder instead
+  - Automatic cleanup if the recycle bin reaches 10 MiB after running Java Code BeanShell or Shell
 - Read My Text
   - Just paste your copied text and it will be read directly with Speech
   
@@ -91,6 +92,16 @@ https://t.me/ryukimodsscreenshots/173
 
 ## Download Links and Changelog
 
+v8.3 https://move2link.co/98413ef
+- Add Voice Chat Loop feature
+- Allow Accessibility Service in Java Code feature if the Accessibility Service is enabled
+- Automatic cleanup recycle_bin if it reaches 10 MiB after running Java Code BeanShell or Shell
+- Add ElevenLabs Speech toggle
+- Karen and Kalita using different ElevenLabs Speech IDs
+- ElevenLabs Speech is stored to KSpeech.mp3 instead of KarenSpeech.mp3
+- KarenTTSCharacter.txt is deprecated and using KSpeechID1.txt and KSpeechID2.txt instead
+- Fix bugs and system improvements
+
 v8.2 https://move2link.co/c24b6e4
 - Fix bugs while using more than one MCP directory
 - Fix filtering bugs
@@ -100,13 +111,12 @@ v8.1 https://move2link.co/50bb7b2
 - Fix bugs and system improvements
 
 v8.0 https://move2link.co/2fdb467
-- Target SDK 36
 - Support modern MCP version 2026-07-28
 - Add a new model gemini-robotics-er-2-preview
 - Add a toggle to use new API https://generativelanguage.googleapis.com/v1beta/interactions
 - Model input can be set by number
 - Name changes applied to history
-- Long press Text Chat to write everything you do but you don't say (it will not be generated)
+- Long press Text Chat for Text in Brackets
 - Fix bugs
 - System and UI improvements
 
@@ -143,20 +153,14 @@ v7.4 https://move2link.co/41d8c7b
 - Show running process and stop process buttons in notification
 - Fix bugs and system improvements
 
-v7.3 https://move2link.co/fb32a7f
-- Fix unsupported mime type text/x-java file
-- Remove Java Code and Shell functions at initialization
-- Fix bugs and system improvements
-- Update Java Code prompt
-- Target SDK 36
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
 ## Instructions
 - In Android 13 and above, enable notification permission manually to get features from notification.
 - Long press functions:
-  - Text Chat > Everything you do but you don't say
+  - Voice Chat > Loop/Normal mode
+  - Text Chat > Text in Brackets
   - Files > Add/remove files
   - Edit Image > Add image
   - Screenshot > Latest/Auto
