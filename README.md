@@ -18,7 +18,7 @@
 - Screen Info
   - Reads any texts on your screen
   - Requires this app to be set as default assistant app
-- Latest/Auto Screenshot
+- Latest/System/Auto Screenshot
 - Front/Rear/Latest Camera
 - Files
   - Support all mime types
@@ -34,7 +34,7 @@
 - Add/update/delete calendar events
 - Real time weather info
 - Create Image
-  - Can create image without toggling to Create Image feature
+  - Can create image in Chat without toggling to the Create Image feature
 - Edit Image
   - Edit image via Java Code 
 - Modify AI Agents name and personalization
@@ -46,10 +46,10 @@
 - Java Code
   - Prompt to control device via Java Code BeanShell automatically
   - Does not allow Root nor ADB Shell nor Shizuku
-  - Can run Java Code without toggling to Java Code feature
+  - Can run Java Code in Chat without toggling to the Java Code feature
 - Shell
   - Prompt to run Shell commands
-  - Can run Shell without toggling to Shell feature
+  - Can run Shell in Chat without toggling to Shell feature
 - Accuracy of any mathematical calculations using Shell and Java Code (without toggling to Shell nor Java Code feature)
 - MCP Workspace
   - Modern MCP version 2026-07-28
@@ -66,7 +66,9 @@
   - Automatic cleanup if the recycle bin reaches 10 MiB after running Java Code BeanShell or Shell
 - Read My Text
   - Just paste your copied text and it will be read directly with Speech
-  
+- Current Activity and Package
+  - Does not require Accessibility Service nor Root
+
 ## Advanced Features
 These features can only be activated if WRITE_SECURE_SETTINGS permission is granted:
 - Auto Screenshot without activating the Accessibility Service
@@ -83,7 +85,7 @@ Or via ADB Shell:
 `adb shell pm grant android.permission.WRITE_SECURE_SETTINGS reiryuki.karenaiassistant`
 
 ## Screenshots
-https://t.me/ryukimodsscreenshots/173
+https://t.me/ryukimodsscreenshots/176
 
 ## Requirements
 - Android 8.1 (SDK 27) and up
@@ -91,6 +93,15 @@ https://t.me/ryukimodsscreenshots/173
 - System Speech. If your ROM doesn't have any system Speech then try to install this: https://github.com/reiryuki/Google-Text-to-Speech-Magisk-Module or https://play.google.com/store/apps/details?id=com.google.android.tts
 
 ## Download Links and Changelog
+
+v8.4 https://move2link.co/1abed0d
+- Separating files button and features button
+- Long press Apps for Current Activity
+- Fix function detection and regex bug
+- Fix MCP system prompt bug
+- Limit retry count to 3 in Java Code, Shell, and Create Image
+- No longer write KarenSearch.html, KarenURLs.txt, KarenPrompt.txt, KarenSystemPrompt.txt, KarenJavaPrompt.txt, & KarenShellPrompt.txt
+- Errors handling and system improvements
 
 v8.3 https://move2link.co/98413ef
 - Add Voice Chat Loop feature
@@ -147,12 +158,6 @@ v7.5 https://move2link.co/0c6f635
 - Remove buggy recycle bin deletion schedule
 - Java Code and Shell improvements
 
-v7.4 https://move2link.co/41d8c7b
-- Fix unsupported mime type image/x-portable-pixmap file
-- Apply recycle_bin folder function
-- Show running process and stop process buttons in notification
-- Fix bugs and system improvements
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -161,28 +166,28 @@ https://t.me/ryukinotes/97
 - Long press functions:
   - Voice Chat > Loop/Normal mode
   - Text Chat > Text in Brackets
+  - Apps > Current Activity
   - Files > Add/remove files
-  - Edit Image > Add image
-  - Screenshot > Latest/Auto
+  - Screenshot > Latest/Auto System/Auto
   - Camera > Rear/Front/Latest
   - Speech > System speech settings
   - Search Song > Lyrics/Chords
   - Continue > with You/without You
   - Stop Speech > Manual force stop system Speech
   - Workspace > View files in the workspace directory
-  - Java Code > Shell
   - MCP Directories > View files in the MCP directories
 
 ## Troubleshootings
-If you can't allow Notification Listener Service or Accessibility Service, try to uninstall the app and reinstall again.
-If the issue still persists, try to search "Restricted Settings" in your Settings app and allow this app there.
-But if you can't find it, then you can allow it via Root access:
+- If the permissions fail to be allowed, then open the app settings and allow the permissions manually.
+- If you can't allow Notification Listener Service or Accessibility Service, try to uninstall the app and reinstall again.
+  If the issue still persists, try to search "Restricted Settings" in your Settings app and allow this app there.
+  But if you can't find it, then you can allow it via Root access:
   
 `su -c appops set reiryuki.karenaiassistant ACCESS_RESTRICTED_SETTINGS allow`
   
-Or just grant the Root access if it's asked in the app and it will run the line above automatically. 
+  Or just grant the Root access if it's asked in the app and it will run the line above automatically. 
   
-Or run via ADB Shell:
+  Or run via ADB Shell:
   
 `adb shell appops set reiryuki.karenaiassistant ACCESS_RESTRICTED_SETTINGS allow`
   
@@ -194,8 +199,8 @@ Or run via ADB Shell:
 - If error "Queue full for IP:" in Create Image, it's likely the server temporary issue and not the application code error.
 
 ## Support and Bug Report
-- Provide KarenError.txt, KarenPrompt.txt, KarenSystemPrompt.txt, & KarenSave.txt from Karen_AI_Assistant folder
-- Provide KarenJavaPrompt.txt, KarenShellPrompt.txt, & crash.log also if exist
+- Provide KarenError.txt & KarenSave.txt from Karen_AI_Assistant folder
+- Provide crash.log also if exist
 - If you don't do above, issues will be closed immediately
 
 ## Credits and contributors
