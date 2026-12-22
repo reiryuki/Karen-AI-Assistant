@@ -57,10 +57,12 @@
   - For example, you can use MCP Service in MT Manager app so that AI has the ability to modify APKs
 - Dual API mode
   - https://generativelanguage.googleapis.com/v1beta/interactions
-    - Support url_context tools so the AI can read URL content directly even the Web Search feature is turned off
-    - Support code_execution tools if user does not upload any file, for example the AI can do mathematical calculations precisely even without Shell nor Java Code
+    - Tools url_context in conversation so the AI can read URL content directly even the Web Search feature is turned off
+    - Tools code_execution to improve the Java Code BeanShell and Shell feature (if user does not upload any file)
   - https://generativelanguage.googleapis.com/v1beta/models/<model_name>:generateContent
 - Information about the actual device free storage, free RAM, battery temperature, & CPU frequency
+- Memories
+  - Summarizing important memories each time history is cleared
 - Recycle bin
   - Files and folders will not be removed permanently by Java Code and Shell functions but will be moved to recycle_bin folder instead
   - Automatic cleanup if the recycle bin reaches 10 MiB after running Java Code BeanShell or Shell
@@ -94,11 +96,21 @@ https://t.me/ryukimodsscreenshots/176
 
 ## Download Links and Changelog
 
+v8.5 https://move2link.co/eddb042
+- Add new model gemini-helium
+- Add summarized memories each time you clear history. Editable in Advanced Settings.
+- Add top toast if not in the UI and it's clickable to the UI
+- Fix double timestamp
+- Prevents reading previous URL except the URL is provided by user
+- Removes previous Screen Info
+- Fix bugs and system improvements
+
 v8.4 https://move2link.co/1abed0d
 - Separating files button and features button
 - Long press Apps for Current Activity
 - Fix function detection and regex bug
 - Fix MCP system prompt bug
+- Fix wrong tools implementation in New API
 - Limit retry count to 3 in Java Code, Shell, and Create Image
 - No longer write KarenSearch.html, KarenURLs.txt, KarenPrompt.txt, KarenSystemPrompt.txt, KarenJavaPrompt.txt, & KarenShellPrompt.txt
 - Errors handling and system improvements
@@ -153,10 +165,6 @@ v7.7 https://move2link.co/259dfc0
 v7.6 https://move2link.co/9d1da12
 - Change "Add Text to Image" to "Edit Image"
 - Fix bugs and system improvements
-
-v7.5 https://move2link.co/0c6f635
-- Remove buggy recycle bin deletion schedule
-- Java Code and Shell improvements
 
 ## Download Tutorial
 https://t.me/ryukinotes/97
