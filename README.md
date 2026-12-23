@@ -96,6 +96,11 @@ https://t.me/ryukimodsscreenshots/176
 
 ## Download Links and Changelog
 
+v8.6 https://move2link.co/4c3c346
+- Fix storage permission issue
+- Fix bugs while Memories is disabled and editing history
+- System improvements
+
 v8.5 https://move2link.co/eddb042
 - Add new model gemini-helium
 - Add summarized memories each time you clear history. Editable in Advanced Settings.
@@ -162,10 +167,6 @@ v7.7 https://move2link.co/259dfc0
 - Rename toggle "Nothing" to "Chat" 
 - Fix bugs and system improvements
 
-v7.6 https://move2link.co/9d1da12
-- Change "Add Text to Image" to "Edit Image"
-- Fix bugs and system improvements
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -205,6 +206,7 @@ https://t.me/ryukinotes/97
 - If the text output contains 3500 characters or more, Google Speech is not stopping even you have clicked the Stop Speech button. To fix that, you can long press the Stop Speech button to force stop Google Speech manually. If you are Rooted, just grant Root if it's asked, so you don't need to force stop manually.
 - If error "javax.net.ssl.SSLPeerUnverifiedException: Hostname lite.duckduckgo.com not verified" occurs, that means it's blocked by your internet provider and you need to use DNS or VPN.
 - If error "Queue full for IP:" in Create Image, it's likely the server temporary issue and not the application code error.
+- DuckDuckGo Search is sometimes inaccessible because it asks for a captcha if traffic exceeds the limit.
 
 ## Support and Bug Report
 - Provide KarenError.txt & KarenSave.txt from Karen_AI_Assistant folder
